@@ -1,6 +1,3 @@
-## Hi there 👋
-
-<!--
 # Hi there, I'm Chery Ardin Dimalta 👋
 
 I'm a D4 Informatics Engineering student at **Politeknik Elektronika Negeri Surabaya (PENS)** based in Surabaya, Indonesia. I love building practical web applications, exploring spatial data (WebGIS), and crafting user-centered interfaces.
@@ -42,13 +39,11 @@ Currently, I'm focusing on strengthening my full-stack development, object-orien
 
 ### 📊 GitHub Stats
 
-![Your GitHub stats](https://github-readme-stats.vercel.app/api?username=USERNAME_KAMU&show_icons=true&theme=tokyonight&hide_border=true)
+(https://github-readme-stats.vercel.app/api?username=USERNAME_KAMU&show_icons=true&theme=tokyonight&hide_border=true)
 
 ---
 
 ### 📫 Let's Connect!
 
-* **LinkedIn:** [Add your LinkedIn link]
-* **Email:** [Add your email]
-* **Portfolio / Figma:** [Add your Figma/Portfolio link]
--->
+* **LinkedIn:** https://www.linkedin.com/in/chery-ardin-dimalta-863021369/
+* **Email:** @cheryaddmlt
