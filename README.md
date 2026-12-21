@@ -1,17 +1,10 @@
 # Hi there, I'm Chery Ardin Dimalta 👋
 
-I'm a D4 Informatics Engineering student at **Politeknik Elektronika Negeri Surabaya (PENS)** based in Surabaya, Indonesia. I love building practical web applications, exploring spatial data (WebGIS), and crafting user-centered interfaces.
-
-Currently, I'm focusing on strengthening my full-stack development, object-oriented programming, and UI/UX engineering skills—and actively documenting my journey here on GitHub!
-
----
-
-### 🚀 Featured Projects
-
-* **[Libria](https://github.com/USERNAME_KAMU/REPO_LIBRIA)** — Full-stack web library management system built with Laravel, PHP, TailwindCSS, and Blade. Features role-based authentication, automated loan due-date calculation, stock tracking, and fine management.
-* **[Base Outdoor](https://github.com/USERNAME_KAMU/SistemSewaAlatCamping-UAS-PBO)** — A camping gear rental system built in Java applying Object-Oriented Programming principles (abstract classes, interfaces, inheritance, composition) and the Strategy design pattern.
-* **WebGIS Coastal Tourism (JLS Tulungagung)** — Spatial analysis and interactive web mapping project exploring coastal destinations and accessibility routes along Jalur Lintas Selatan using QGIS, Leaflet.js, GeoJSON, and spatial SQL.
-* **UI/UX Prototypes** — Designed user-centered prototypes in Figma such as **PorsiPas** (closed-loop feedback system for food waste reduction), **Isyaraku** (BISINDO sign language learning app), and **PENSaku** (AI-driven student task prioritization).
+* 🎓 D4 Informatics Engineering student at **PENS**, Surabaya
+* 💻 I enjoy making useful websites, simple apps, and clean UI designs
+* 🗺️ Also exploring digital maps (WebGIS) along the way
+* 🌱 Currently learning more about web development, OOP, and UI/UX
+* 🚀 Using GitHub to save my projects and track my learning progress
 
 ---
 
@@ -39,7 +32,7 @@ Currently, I'm focusing on strengthening my full-stack development, object-orien
 
 ### 📊 GitHub Stats
 
-(https://github-readme-stats.vercel.app/api?username=chery220&show_icons=true&theme=tokyonight&hide_border=true)
+![chery220's GitHub stats](https://github-readme-stats.vercel.app/api?username=chery220&show_icons=true&theme=tokyonight&hide_border=true)
 
 ---
 
