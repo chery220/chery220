@@ -39,7 +39,7 @@ Currently, I'm focusing on strengthening my full-stack development, object-orien
 
 ### 📊 GitHub Stats
 
-(https://github-readme-stats.vercel.app/api?username=USERNAME_KAMU&show_icons=true&theme=tokyonight&hide_border=true)
+(https://github-readme-stats.vercel.app/api?username=chery220&show_icons=true&theme=tokyonight&hide_border=true)
 
 ---
 
