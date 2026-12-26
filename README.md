@@ -2,8 +2,7 @@
 
 * 🎓 D4 Informatics Engineering student at **PENS**, Surabaya
 * 💻 I enjoy making useful websites, simple apps, and clean UI designs
-* 🗺️ Also exploring digital maps (WebGIS) along the way
-* 🌱 Currently learning more about web development, OOP, and UI/UX
+* 🌱 Currently learning more about web development, UI/UX, and exploring IoT (Internet of Things)
 * 🚀 Using GitHub to save my projects and track my learning progress
 
 ---
