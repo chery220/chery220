@@ -1,4 +1,4 @@
-# Hi there, I'm Chery Ardin Dimalta 👋
+# Hi there, I'm Chery👋
 
 * 🎓 D4 Informatics Engineering student at **PENS**, Surabaya
 * 💻 I enjoy making useful websites, simple apps, and clean UI designs
@@ -39,4 +39,4 @@
 ### 📫 Let's Connect!
 
 * **LinkedIn:** https://www.linkedin.com/in/chery-ardin-dimalta-863021369/
-* **Email:** @cheryaddmlt
+* **Email:** cheryardin@gmail.com
